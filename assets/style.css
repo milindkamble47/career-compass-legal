@@ -144,8 +144,8 @@ blockquote.consent-text p:last-child { margin-bottom: 0; }
 /* Text still to be filled in from the lawyer-approved version. Remove every one before publishing. */
 mark.fill {
   background: var(--fill);
-  padding: 0 2px;
-  border-radius: 2px;
+  padding: 0 0px;
+  border-radius: 0px;
 }
 
 footer.site {
